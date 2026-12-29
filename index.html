@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seven tiny browser games | sevenfun</title>
+<meta name="description" content="Seven quick games in one page: reactions, memory, number order, ink colours, slide puzzle, target sums and dodge. Keyboard and touch.">
+<link rel="canonical" href="https://sevenfun.github.io/">
+<meta property="og:title" content="Seven tiny browser games">
+<meta property="og:description" content="Seven quick games in one page, playable by keyboard or touch.">
+<meta property="og:url" content="https://sevenfun.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffd23f'/%3E%3Cpath d='M8 7h16v4L16 26h-5l7-14H8z' fill='%23122a5c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Seven tiny games</h1></header>
+<main>
+<nav aria-label="Games"><ol id="menu"></ol></nav>
+<section id="stage" aria-labelledby="name">
+<div class="top"><div><h2 id="name"></h2><p id="how"></p></div><p class="best"><span>Best</span><strong id="best"></strong></p></div>
+<div id="board"></div>
+<div class="bottom"><button type="button" id="start">Start</button><p id="status" role="status"></p></div>
+</section>
+</main>
+<footer><p>Best scores stay in this browser. <button type="button" id="clear">Clear best scores</button></p>
+<p>Open source under MIT. <a href="https://github.com/sevenfun/sevenfun.github.io">Code and issues on GitHub</a></p></footer>
+<noscript><p>These games need JavaScript.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
