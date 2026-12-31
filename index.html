@@ -11,8 +11,16 @@
 <meta property="og:url" content="https://sevenfun.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffd23f'/%3E%3Cpath d='M8 7h16v4L16 26h-5l7-14H8z' fill='%23122a5c'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
 </head>
 <body>
+<!-- guide:bar -->
+<div class="gd-bar" role="navigation" aria-label="About this site">
+<p><strong>sevenfun</strong> <span>Seven tiny games for a short break.</span></p>
+<div><button type="button" data-goto="gd-what">What it is</button><button type="button" data-goto="gd-how">How it works</button><button type="button" data-goto="gd-examples">Examples</button><button type="button" data-goto="gd-questions">Questions</button><a href="https://github.com/sevenfun/sevenfun.github.io">GitHub</a></div>
+</div>
+<!-- /guide:bar -->
 <header><h1>Seven tiny games</h1></header>
 <main>
 <nav aria-label="Games"><ol id="menu"></ol></nav>
@@ -22,6 +30,31 @@
 <div class="bottom"><button type="button" id="start">Start</button><p id="status" role="status"></p></div>
 </section>
 </main>
+<!-- guide -->
+<div class="gd" role="region" aria-label="Guide">
+<div class="gd-sec" id="gd-what" tabindex="-1"><h2>What is sevenfun?</h2><div>
+<p class="gd-lead">sevenfun is a set of seven tiny games on one page. A round is short, and the rules fit in a few lines. There are no levels to unlock, no adverts and no account, so you can play one round and get back to what you were doing.</p>
+<p>The games test different things: quick reactions, memory, attention, logic, mental arithmetic and steady hands. All of them work with a keyboard or by touch. Your best scores are kept in this browser and nowhere else.</p>
+<h3>Who it’s for</h3>
+<ul><li>A break between two tasks</li><li>Waiting for a bus or a meeting</li><li>A friendly contest on one phone</li></ul></div></div>
+<div class="gd-sec" id="gd-how" tabindex="-1"><h2>How it works</h2>
+<ol><li><h3>Pick a game</h3><p>Choose from the list. The rule appears beside it.</p></li>
+<li><h3>Press Start</h3><p>Each game says which keys work, and tapping works too.</p></li>
+<li><h3>Beat your best</h3><p>Your best score sits in the corner of each game.</p></li>
+<li><h3>Start fresh</h3><p>“Clear best scores” at the bottom of the game area resets everything.</p></li></ol></div>
+<div class="gd-sec" id="gd-examples" tabindex="-1"><h2>Examples</h2><div class="gd-exs">
+<div class="gd-ex"><h3>Quick press</h3><p class="gd-l">You enter</p><pre tabindex="0">Press when the panel turns dark. Five tries.</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">Your score is the middle of the five times.</pre><p>Using the middle time means one slow press doesn’t ruin the round.</p><p><a href="https://sevenfun.github.io/#react" target="_blank" rel="noopener">Open Quick press</a></p></div>
+<div class="gd-ex"><h3>Ink match</h3><p class="gd-l">You enter</p><pre tabindex="0">The word BLUE printed in orange</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">Answer: no match</pre><p>Reading is so automatic that the word gets in the way of the color. Psychologists call this the Stroop effect.</p><p><a href="https://sevenfun.github.io/#ink" target="_blank" rel="noopener">Open Ink match</a></p></div>
+<div class="gd-ex"><h3>Slide</h3><p class="gd-l">You enter</p><pre tabindex="0">Eight tiles and one gap, mixed up</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">Put them back in order from 1 to 8.</pre><p>Every puzzle you get can be solved.</p><p><a href="https://sevenfun.github.io/#slide" target="_blank" rel="noopener">Open Slide</a></p></div></div></div>
+<div class="gd-sec" id="gd-questions" tabindex="-1"><h2>Questions</h2><div>
+<h3>Can I compare reaction times with a friend?</h3>
+<p>Only on the same device. Screens, keyboards and touch panels each add their own delay.</p>
+<h3>Where did my scores go?</h3>
+<p>They live in this browser. Private windows, another device or clearing your browsing data will lose them.</p>
+<h3>Are the games accessible?</h3>
+<p>All seven can be played by keyboard. Dodge and Echo rely on sight and have no screen reader version, and Ink match needs you to tell four colors apart.</p></div></div>
+</div>
+<!-- /guide -->
 <footer><p>Best scores stay in this browser. <button type="button" id="clear">Clear best scores</button></p>
 <p>Open source under MIT. <a href="https://github.com/sevenfun/sevenfun.github.io">Code and issues on GitHub</a></p></footer>
 <noscript><p>These games need JavaScript.</p></noscript>
